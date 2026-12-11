@@ -1,4 +1,4 @@
-# pizzaboy192.github.io
+# pizzaboy192.com
 the new home of pizzaboy192.com
 
 I was going to spend time moving my whole site over, but [archive.org has enough of it to not worry about it](https://web.archive.org/web/20260000000000*/pizzaboy192.com).
