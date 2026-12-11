@@ -34,4 +34,4 @@ I do have ads. Please don’t be upset about them. They don’t really earn me a
 
 Pages will be re-organized as I work on them and make them make more sense.
 
-Page of links kept for posterity
+[Page of links kept for posterity](https://pizzaboy192.github.io/links.md)
